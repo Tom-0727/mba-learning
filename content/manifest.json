@@ -1,0 +1,96 @@
+{
+  "updated": "2026-05-22",
+  "title": "MBA for Founders",
+  "subtitle": "用 MBA 的核心框架理解专业创业者每天在做什么",
+  "chapters": [
+    {
+      "id": "overview",
+      "title": "先建立全局图",
+      "subtitle": "MBA 不是知识清单，而是一套经营判断系统",
+      "file": "00-overview.md",
+      "duration": "8 min",
+      "tags": ["总览", "创业者", "学习路径"]
+    },
+    {
+      "id": "curriculum",
+      "title": "MBA 会学什么",
+      "subtitle": "核心课、选修课、人脉与真正的价值重心",
+      "file": "01-curriculum.md",
+      "duration": "12 min",
+      "tags": ["课程", "人脉", "价值"]
+    },
+    {
+      "id": "accounting-finance",
+      "title": "会计与金融",
+      "subtitle": "把公司看成现金、风险和回报的系统",
+      "file": "02-accounting-finance.md",
+      "duration": "10 min",
+      "tags": ["财务", "融资", "资本"]
+    },
+    {
+      "id": "market-growth",
+      "title": "市场与增长",
+      "subtitle": "选择客户、设计价值、让收入可重复",
+      "file": "03-market-growth.md",
+      "duration": "10 min",
+      "tags": ["营销", "销售", "增长"]
+    },
+    {
+      "id": "operations-analytics",
+      "title": "运营与数据",
+      "subtitle": "让承诺稳定交付，让判断有证据",
+      "file": "04-operations-analytics.md",
+      "duration": "10 min",
+      "tags": ["运营", "数据", "实验"]
+    },
+    {
+      "id": "strategy-economics",
+      "title": "战略与经济学",
+      "subtitle": "判断赛道、结构、竞争和取舍",
+      "file": "05-strategy-economics.md",
+      "duration": "11 min",
+      "tags": ["战略", "经济学", "竞争"]
+    },
+    {
+      "id": "leadership-org",
+      "title": "领导力与组织",
+      "subtitle": "把个体能力变成团队执行力",
+      "file": "06-leadership-org.md",
+      "duration": "10 min",
+      "tags": ["领导力", "组织", "沟通"]
+    },
+    {
+      "id": "entrepreneurship",
+      "title": "创业者操作系统",
+      "subtitle": "从机会识别到融资、团队、扩张",
+      "file": "07-entrepreneurship.md",
+      "duration": "13 min",
+      "tags": ["创业", "验证", "扩张"]
+    },
+    {
+      "id": "cases-network",
+      "title": "案例、人脉与场域",
+      "subtitle": "为什么 MBA 的学习不只发生在课堂",
+      "file": "08-cases-network.md",
+      "duration": "9 min",
+      "tags": ["案例", "人脉", "校友"]
+    },
+    {
+      "id": "learning-plan",
+      "title": "轻量学习计划",
+      "subtitle": "用 30 天建立创业者 MBA 基础",
+      "file": "09-learning-plan.md",
+      "duration": "8 min",
+      "tags": ["计划", "练习", "复盘"]
+    },
+    {
+      "id": "sources",
+      "title": "研究来源",
+      "subtitle": "本项目使用的一手资料和判断边界",
+      "file": "99-sources.md",
+      "duration": "6 min",
+      "tags": ["来源", "方法"]
+    }
+  ]
+}
+

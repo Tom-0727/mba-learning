@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="用 MBA 的核心框架理解专业创业者每天在做什么。">
+    <title>MBA for Founders</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="课程章节">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <div>
+            <p class="eyebrow">MBA Learning</p>
+            <h1>MBA for Founders</h1>
+          </div>
+        </div>
+        <label class="search-label" for="search">搜索课程</label>
+        <input id="search" class="search" type="search" placeholder="财务、增长、战略..." autocomplete="off">
+        <div class="progress-card">
+          <div class="progress-row">
+            <span>学习进度</span>
+            <strong id="progressText">0/0</strong>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <span id="progressBar"></span>
+          </div>
+        </div>
+        <nav id="chapterNav" class="chapter-nav"></nav>
+      </aside>
+
+      <main class="main">
+        <section class="top-panel">
+          <div>
+            <p class="eyebrow">创业者商业训练</p>
+            <h2 id="pageTitle">正在加载...</h2>
+            <p id="pageSubtitle" class="subtitle"></p>
+          </div>
+          <div class="top-actions">
+            <button id="markDone" class="button primary" type="button">标记完成</button>
+            <button id="copyLink" class="button" type="button">复制链接</button>
+          </div>
+        </section>
+
+        <section class="study-board" aria-label="学习总览">
+          <div class="map-card">
+            <img src="assets/mba-system-map.svg" alt="MBA 课程与创业者动作的关系图">
+          </div>
+          <div class="insight-card">
+            <span class="label">核心判断</span>
+            <p id="chapterInsight">MBA 的重点不是记课程名，而是把课程变成经营动作。</p>
+          </div>
+        </section>
+
+        <article id="content" class="content" aria-live="polite"></article>
+      </main>
+    </div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
+

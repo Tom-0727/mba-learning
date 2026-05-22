@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">MBA founder operating system map</title>
+  <desc id="desc">A visual map connecting MBA course areas with founder actions.</desc>
+  <rect width="960" height="540" fill="#eef2f0"/>
+  <circle cx="480" cy="270" r="118" fill="#1f4d5a"/>
+  <text x="480" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#fff">Founder</text>
+  <text x="480" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#e7f2f3">Operating System</text>
+  <g font-family="Arial, sans-serif" font-size="18" font-weight="700">
+    <g>
+      <line x1="386" y1="198" x2="226" y2="118" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="86" y="76" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="191" y="106" text-anchor="middle" fill="#263238">Accounting</text>
+      <text x="191" y="130" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">read business reality</text>
+    </g>
+    <g>
+      <line x1="480" y1="152" x2="480" y2="74" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="375" y="34" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="480" y="64" text-anchor="middle" fill="#263238">Finance</text>
+      <text x="480" y="88" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">allocate scarce capital</text>
+    </g>
+    <g>
+      <line x1="574" y1="198" x2="734" y2="118" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="664" y="76" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="769" y="106" text-anchor="middle" fill="#263238">Marketing</text>
+      <text x="769" y="130" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">choose customers</text>
+    </g>
+    <g>
+      <line x1="599" y1="270" x2="754" y2="270" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="688" y="235" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="793" y="265" text-anchor="middle" fill="#263238">Operations</text>
+      <text x="793" y="289" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">deliver repeatedly</text>
+    </g>
+    <g>
+      <line x1="574" y1="342" x2="734" y2="422" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="664" y="394" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="769" y="424" text-anchor="middle" fill="#263238">Data</text>
+      <text x="769" y="448" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">learn from evidence</text>
+    </g>
+    <g>
+      <line x1="480" y1="388" x2="480" y2="466" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="375" y="436" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="480" y="466" text-anchor="middle" fill="#263238">Strategy</text>
+      <text x="480" y="490" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">make tradeoffs</text>
+    </g>
+    <g>
+      <line x1="386" y1="342" x2="226" y2="422" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="86" y="394" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="191" y="424" text-anchor="middle" fill="#263238">Leadership</text>
+      <text x="191" y="448" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">turn people into action</text>
+    </g>
+    <g>
+      <line x1="361" y1="270" x2="206" y2="270" stroke="#6c8c7d" stroke-width="3"/>
+      <rect x="62" y="235" width="210" height="70" rx="8" fill="#ffffff" stroke="#d6dfdc"/>
+      <text x="167" y="265" text-anchor="middle" fill="#263238">Entrepreneurship</text>
+      <text x="167" y="289" text-anchor="middle" font-size="14" font-weight="400" fill="#5f6b6d">test under uncertainty</text>
+    </g>
+  </g>
+</svg>
